@@ -6,7 +6,8 @@
 * multimedia/gst-plugins-base1 |                                                                                                                                                                                       * multimedia/gst-plugins-good  |                                                                                                                                                                                     
 * multimedia/gstreamer1        |                                                                                                                                                                                     
 * multimedia/totem             | Cannot find required GStreamer-0.10 plugin 'playbin2'                                                                                                                               
-* multimedia/youtube-dl        | * print/system-config-printer  |
+* multimedia/youtube-dl        |
+* print/system-config-printer  |
 * python/automat               |
 * python/chardet               |
 * python/cheroot               |
