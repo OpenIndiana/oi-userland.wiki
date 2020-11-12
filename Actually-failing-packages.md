@@ -1,4 +1,12 @@
-* print/system-config-printer  |
+* desktop/keepassx             | finds qt-5.x instead qt-4.x                                                                                                                                                          
+* developer/meson              | unresolved dependency                                                                                                                                                                * developer/gcc-10             |                                                                                                                                                                                     
+* library/clutter-gst          |                                                                                                                                                                                     
+* library/libetonyek           |                                                                                                                                                                                     
+* library/wxwidgets-3          | depend type=require fmri=__TBD pkg.debug.depend.file=libgstplayer-1.0.so.0                                                                                                          * multimedia/gst-plugins-base  |                                                                                                                                                                                     
+* multimedia/gst-plugins-base1 |                                                                                                                                                                                       * multimedia/gst-plugins-good  |                                                                                                                                                                                     
+* multimedia/gstreamer1        |                                                                                                                                                                                     
+* multimedia/totem             | Cannot find required GStreamer-0.10 plugin 'playbin2'                                                                                                                               
+* multimedia/youtube-dl        | * print/system-config-printer  |
 * python/automat               |
 * python/chardet               |
 * python/cheroot               |
