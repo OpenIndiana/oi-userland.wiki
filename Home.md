@@ -5,6 +5,6 @@
 - We want a newer version of Python and assorted packages
 - We want a newer Perl version
 - We want newer/updated JDK versions
-- Acutally several packages cannot be build:
+- Currently several packages cannot be build
 
 
