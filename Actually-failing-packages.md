@@ -22,3 +22,6 @@
 * python/twisted               |
 * python/zope-interface        |
 * ruby/facter                  |
+* encumbered/gst-plugins-bad   | photography-enumtypes.c:199:9: error: 'GST_PHOTOGRAPHY_FOCUS_MODE_CONTINUOUS_NORMAL' undeclare
+* encumbered/gst-plugins-bad1  | photography-enumtypes.c:239:9: error: 'GST_PHOTOGRAPHY_EXPOSURE_MODE_MANUAL' undeclared (first
+* encumbered/vobcopy           | vermutlich gmake-4.3-Problem
